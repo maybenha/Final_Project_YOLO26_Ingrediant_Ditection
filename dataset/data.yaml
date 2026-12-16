@@ -1,0 +1,30 @@
+# path: D:/NUM-Lecturer/Senior-Year4/Lesson-DOC/AI/ai_case_project/Final_Project_YOLO26_Ingrediant_Ditection/dataset
+# train: train/images
+# val: valid/images
+
+path: /content/dataset
+train: train/images
+val: valid/images
+
+nc: 20
+names:
+  0: Avocado
+  1: Cherry
+  2: Durian
+  3: Grape
+  4: Kiwi
+  5: Lemon
+  6: Mango
+  7: Papaya
+  8: Pear
+  9: Star Fruit
+  10: Broccoli
+  11: Cabbage
+  12: Carrot
+  13: Cauliflower
+  14: Cucumber
+  15: Garlic
+  16: Ginger
+  17: Onion
+  18: Potato
+  19: Tomato
