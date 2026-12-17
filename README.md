@@ -86,7 +86,7 @@ Fruit-Vegetable-Detection/
 
 1. Clone the repository
 
-git clone https://github.com/your-username/Fruit-Vegetable-Detection.git
+git clone https://github.com/maybenha/Final_Project_YOLO26_Ingrediant_Ditection.git
 
 2. Navigate to the project directory
 
