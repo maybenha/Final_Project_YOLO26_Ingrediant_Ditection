@@ -55,32 +55,6 @@ Deep learning framework
 
 Roboflow (Optional)
 
-Dataset preparation and annotation
-
-📂 Project Structure ( will implement soon )
-
-Fruit-Vegetable-Detection/
-│
-├── dataset/
-│   ├── images/
-│   │   ├── train/
-│   │   └── val/
-│   └── labels/
-│       ├── train/
-│       └── val/
-│
-├── runs/
-│   └── detect/
-│
-├── models/
-│   └── best.pt
-│
-├── data.yaml
-├── train.py
-├── detect.py
-├── webcam.py
-├── requirements.txt
-└── README.md
 
 🚀 Installation
 
