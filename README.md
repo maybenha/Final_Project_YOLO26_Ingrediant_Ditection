@@ -1,4 +1,5 @@
 <img width="200" height="200" alt="num" src="https://github.com/user-attachments/assets/0fb452dd-3984-4ff9-a971-ad6b8cf23afd" />
+
  # Final_Project_YOLO26_Ingrediant_Ditection
 🍎 Fruit & Vegetable Detection and Counting Using YOLOv8
 
