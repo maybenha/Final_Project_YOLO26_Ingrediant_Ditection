@@ -1,12 +1,8 @@
-# path: D:/NUM-Lecturer/Senior-Year4/Lesson-DOC/AI/ai_case_project/Final_Project_YOLO26_Ingrediant_Ditection/dataset
-# train: train/images
-# val: valid/images
-
 path: /content/dataset
 train: train/images
 val: valid/images
 
-nc: 20
+nc: 60
 names:
   0: Avocado
   1: Cherry
@@ -28,7 +24,6 @@ names:
   17: Onion
   18: Potato
   19: Tomato
-#////
   20: apple
   21: banana
   22: orange
@@ -49,7 +44,6 @@ names:
   37: radish
   38: sweet potato
   39: mushroom
-  /////
   40: Apricot
   41: Blackberry
   42: Blueberry
