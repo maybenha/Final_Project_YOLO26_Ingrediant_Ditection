@@ -137,3 +137,5 @@ Develop a mobile application for object detection.
 Add object tracking to avoid repeatedly counting the same items across video frames.
 
 Build a user-friendly interface for image and video detection.
+
+#NUM #Author_Yoeun_Panha
